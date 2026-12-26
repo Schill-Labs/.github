@@ -1,7 +1,6 @@
-# Schill Labs
+# Schill Labs (`.github`)
 
-Schill Labs builds software. The public site is [schilllabs.com](https://schilllabs.com).
+Organization profile, community health files, and security policy for **[Schill Labs](https://schilllabs.com)**.
 
-This organization holds the company repositories. Product code stays private. Public repositories are the company site and store legal pages.
-
-To report a security issue, read [SECURITY.md](SECURITY.md).
+- **Organization profile:** [`profile/README.md`](profile/README.md) (rendered on [github.com/Schill-Labs](https://github.com/Schill-Labs))
+- **Security policy:** [`SECURITY.md`](SECURITY.md)
